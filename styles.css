@@ -1,0 +1,501 @@
+/* #id
+.class */
+/* #prod{
+    background-color: brown;
+    color:blue;
+}
+.car{
+    background-color: aqua;
+    color: wheat;
+}
+.mydiv{
+    background-color: black;
+}
+#wala{
+    background-color: chartreuse;
+}
+div{
+    background-color: bisque;
+} */
+/* .mydiv { */
+/* color: aquamarine; */
+/* color: rgb(240, 117, 117); */
+/* color:#ffff;
+    background-color: rgb(185, 155, 212); */
+/* red green blue alpha  */
+/* color: rgba(255, 0, 0, 0.5); */
+
+/* background-color: rgb(90, 136, 176);
+width:300px;
+/* height: 200px; */
+/* height: 400px;
+overflow: auto ; */
+
+/* border-width:10px;
+border-color:red;
+border-style:solid; */
+/* solid
+dashed
+dotted
+double
+groove
+inset
+outset */
+/* border: 10px red outset;  */
+
+/* } */
+
+/* body { */
+/* background-image: url(images/Impressionist\ Sunflower\ Wall\ Art\ _\ Vibrant\ Yellow\ Floral\ Painting\ for\ Modern\ Home\ Decor.jpg);
+    /* background-position: center; */
+/* background-size: cover; */
+/* height: 400px; */
+/* background-repeat: no-repeat; */
+/* background-attachment: fixed; */
+
+/* } */
+
+/* .mydiv1{
+    background-color: rgb(245, 169, 70);
+    width: 300px;
+    border: 1px red solid;
+    padding: 20px 40px 20px 40px;
+    margin: 20px 200px 40px 50px;
+     padding: 20px 40px 20px 40px;
+    margin: 20px 200px 40px 50px;
+
+    border-radius: 20px;
+    margin:auto;
+    transition: 0.3;
+    box-shadow: 10px 10px 20px;
+    cursor: pointer;
+  text-align: center;
+  /* display:block; */
+/* display: inline-block none inline block ; */
+/* } */
+
+/* .mydiv1:hover{
+    box-shadow: 10px 10px 
+    10px 0 rgba(0,0,0,4)
+} */
+/* .img{
+    background-color: rgb(245, 169, 70);
+    width:200px;
+    height:200px ;
+    border-radius: 50%;
+} */
+
+/* .mydiv1 button{
+    border:none;
+    padding:5px;
+    border-radius: 5px;
+    background-color: rgb(216, 222, 135);
+    color: black;
+    cursor: pointer;
+    transition: 0.3;
+}
+.mydiv1 button:hover{
+background-color: rgb(193, 241, 0);
+
+/* }  */
+
+/* .mudiv {
+    background-color: brown;
+    color: white;
+    display: inline-block;
+    height: 200px;
+    width: 200px;
+} */
+
+/* a {
+    background-color: blue;
+    color: rgb(250, 250, 250);
+     display: inline-block;
+}  */
+/* .cont{
+    background-color: rgb(0, 0, 0);
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+    justify-content:center;/*flex-start flex-end space-between space-around space-evenly*/
+/* flex-direction: row;
+    align-items: center;
+} */
+/* 
+.col{
+    background-color: yellow;
+    width: 50px;
+
+} */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* .parent{
+    background-color: brown;
+    display: grid;
+    /* width:750px; */
+/* grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); */
+/* gap:20px; */
+
+/* } */
+.colu {
+    background-color: yellow;
+}
+
+.header {
+    background-color: black;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.header h2 {
+    color: white;
+
+}
+
+.header h2:hover {
+    color: rgb(242, 165, 22);
+}
+
+.links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.links a:hover {
+    color: rgb(242, 165, 22);
+}
+
+.hero {
+    background-image: url(Impressionist\ Sunflower\ Wall\ Art\ _\ Vibrant\ Yellow\ Floral\ Painting\ for\ Modern\ Home\ Decor.jpg);
+    height: 500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+    font-family: "Georgia", serif;
+    font-weight: bold;
+    color: white;
+
+    text-shadow: 0 5px 15px rgba(0, 0, 0, .4);
+
+    animation: fadeUp 2s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1 {
+    color: white;
+    cursor: pointer;
+
+}
+
+.hero h1:hover {
+    color: blueviolet;
+}
+
+/* Search Box */
+.search-box {
+    width: 500px;
+    max-width: 90%;
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, .95);
+    border-radius: 50px;
+    padding: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+    margin-top: 30px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    background: transparent;
+    color: #444;
+}
+
+.search-box input::placeholder {
+    color: #999;
+}
+
+.search-box button {
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #f4b400;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+.hero h2{
+    font-size: 22px;
+    font-weight: 300;
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px rgba(0,0,0,.4);
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+h2{
+    color:black;
+}
+.hero h2:hover{
+    color: red;
+    transform: translateY(-3px);
+}
+.search-box button:hover {
+    background: blueviolet;
+    transform: scale(1.08);
+}
+/**/
+.hero{
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero h1{
+    font-size: 70px;
+    color: white;
+    margin-bottom: 15px;
+    text-shadow: 0 5px 15px rgba(0,0,0,.4);
+}
+
+.hero h2{
+    color: white;
+    font-size: 24px;
+    font-weight: 300;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 10px rgba(0,0,0,.5);
+}
+
+.search-box{
+    width: 550px;
+    max-width: 90%;
+    display: flex;
+    align-items: center;
+    background: rgba(255,255,255,.95);
+    border-radius: 50px;
+    padding: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.search-box input{
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    background: transparent;
+}
+
+.search-box button{
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #f4b400;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.search-box button:hover{
+    background:blueviolet;
+    transform: scale(1.08);
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));/* that what helps us */
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 70px;
+
+}
+
+.products-card {
+    background-color: rgb(234, 236, 113);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    /* Let the grid control the width */
+    max-width: 300px;
+    /* Maximum card width */
+    height: 300px;
+    margin: 0 auto;
+    /* Center the card inside its grid cell */
+    padding: 15px;
+
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+    cursor: pointer;
+    transition: .3s;
+}
+
+.products-card:hover {
+    transform: translateY(-8px);
+}
+
+.products-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    transition: transform .5s ease;
+    /* Remove the 20px padding */
+    box-shadow: 0 0 0 rgba(0, 0, 0, .15);
+
+}
+
+.products-card:hover img {
+    transform: scale(1.08);
+    overflow: hidden;
+}
+
+.products-card h2 {
+    margin-bottom: 10px;
+}
+
+.products-card p {
+    color: blueviolet;
+    margin-bottom: 10px;
+}
+
+.products-card button {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: rgb(226, 151, 11);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.products-card button:hover {
+    background-color: blueviolet;
+}
+
+.footer {
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+    color: #fff;
+    height: 900;
+}
+
+.footer-links {
+    margin-bottom: 10px;
+
+}
+
+.footer-links {
+    color: blueviolet;
+    margin-left: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: blueviolet;
+    margin-left: 10px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footersocial {
+    margin-bottom: 10px;
+
+}
+
+.footersocial a {
+    color: #fff;
+    margin-left: 10px;
+}
+
+.footersocial a :hover {
+    color: blueviolet;
+
+}
+
+/* .links a:hover{
+    color:rgb(207, 202, 91);
+ }
+/* .container {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    margin: 100px;
+
+    /* Apply multiple transforms together */
+/* transform: translate(200px) scale(2) rotate(90deg) skew(10deg, 10deg); */
+
+/* transition: transform 0.1s ease; */
+/* } */
+/* 
+.container:hover {
+    transform: translateX(150px) scale(1.5) rotate(90deg) skew(0deg, 0deg);
+} */
+/* #mydiv2{
+
+    background-color: rgb(245, 196, 132);
+    width: 300;
+    height: 200px;
+    border: 1px red solid;
+          text-align: center;
+
+     /* top right bottom left */
+/* padding: 20px 40px 20px 40px;
+    margin: 20px 200px 40px 50px; */
+
+/* border-radius: 20px;
+    margin:auto;
+    transition: 0.3;
+    box-shadow: 10px 10px 20px;
+    cursor: pointer;
+
+/* } 
