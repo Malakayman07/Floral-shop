@@ -499,3 +499,135 @@ h2{
     cursor: pointer;
 
 /* } 
+@media (max-width: 1024px) {
+
+    .hero {
+        height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .search-box {
+        width: 450px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 20px;
+    }
+}
+@media (max-width: 768px) {
+
+    /* Header */
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .links a {
+        margin-left: 0;
+    }
+
+    /* Hero */
+
+    .hero {
+        height: auto;
+        min-height: 450px;
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+
+    /* Search */
+
+    .search-box {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .search-box input {
+        font-size: 16px;
+        padding: 12px 15px;
+    }
+
+    .search-box button {
+        width: 48px;
+        height: 48px;
+        font-size: 18px;
+    }
+
+    /* Products */
+
+    .products {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .products-card {
+        max-width: 100%;
+    }
+
+    /* Footer */
+
+    .footer-links,
+    .footersocial {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 16px;
+    }
+
+    .search-box {
+        padding: 5px;
+    }
+
+    .search-box input {
+        font-size: 14px;
+    }
+
+    .search-box button {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
+    }
+
+    .products-card {
+        height: auto;
+        padding: 15px;
+    }
+
+    .products-card img {
+        height: 170px;
+    }
+}
